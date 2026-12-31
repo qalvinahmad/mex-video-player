@@ -36,6 +36,11 @@ Which formats play depends on the browser.
 
 HTML, CSS and JavaScript with no build step. The native core is based on [mpv](https://mpv.io).
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Credits
 
 The video in the screenshots is [Big Buck Bunny](https://peach.blender.org), © Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Icons: [Lucide](https://lucide.dev).
